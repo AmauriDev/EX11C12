@@ -18,8 +18,23 @@ The program is a console application.
 - Store each signal to character array.
 - Print value store in character string as symbol representation.
 
+
 ## Requirements
 **Language:** ANSI C
+
+## [0.2.0] 2025-11-24
+### Added
+- `char_to_int()` - Converts a digital character ('0' - '9') into its integer value
+  **Arguments**
+  - c - character (as an `int`, from `fgect()`).
+  **Behavior**
+  - Filters invalid character using `isdigit()` from `<ctype.h>`
+  - Returns the numeric value between 0 and 9
+  - Return 0 for non-digit input (fallback behavior, depending on your implementation)
+
+## [0.1.0] 2025-11-20
+### Update
+- README with exercise source and author information.
 
 ### Library dependencies
 - `ctype.h`
