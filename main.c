@@ -7,26 +7,27 @@
 #define COLS 30
 #define SIGNAL_LENGTH 11
 #define EXIT_ON_ERROR 1
+#include "src/modules.h" // local modules
 int main()
 {
     // Declare local variables.
     static int inputValue[ROWS][COLS];
+    static int *allInput = &inputValue[0][0];
     char outputValue[ROWS][COLS + 1];
     char signal[SIGNAL_LENGTH] = {' ', '\'', '.', ':', '~', '*', '=', '"', '%', '#'};
     int indexValue = 0, rows = 0, cols = 0;
     int c;
     FILE *in;
 
+
     // Open a file.
     in = open_file("file.txt", "r", EXIT_ON_ERROR);
 
 
-    while((c = getc(in)) != EOF){
-        if(isdigit(c) && !isspace(c) && c != '\n'){
-            inputValue[rows][cols] = (int) c - '0';
-            cols++;
-        }
+    while((c = fgetc(in)) != EOF){
+        if(isspace(c)) continue;
 
+        *(allInput++) = char_to_int(c);
     }
 
 
@@ -57,11 +58,5 @@ int main()
 }
 
 // Modules definition
-int convert_char_to_int(int c){
-// dependencies `ctype.h
-    int digit = 0;
-    if(isdigit(c) && !isspace(c) && c != '\n')
-        digit = (int) c - '0';
 
-    return digit;
-}
+
