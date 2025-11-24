@@ -1,4 +1,4 @@
-# README
+# CHANGELOG
 
 ## Title
 **Exercise 11 - `Character digital representation`**
