@@ -55,3 +55,13 @@ int main()
     }
     return 0;
 }
+
+// Modules definition
+int convert_char_to_int(int c){
+// dependencies `ctype.h
+    int digit = 0;
+    if(isdigit(c) && !isspace(c) && c != '\n')
+        digit = (int) c - '0';
+
+    return digit;
+}
