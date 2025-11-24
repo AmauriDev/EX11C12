@@ -1,41 +1,71 @@
-# README  
+# README
+
+## Title
+**Exercise 11 - `Character-based representation`**
 
 ## Description
-This exercise teaches student how to simulate `Character digital representation`.
-It opens a document with 20 rows of numeric values and 30 columns, each column is separate by a blank whitespace
-The user can play with darkness level with numeric value between [0/9].
+This exercise teaches students how to simulate `Character-based digital representation`.
+It opens a document with 20 rows of numeric values and 30 columns, each column is separate by a blank whitespace.
+The user can play with darkness level with numeric value between 0 through 9.
 
-## Features.
-It must ask for a filename interactive.
-It must open the file in readmode.
-it must hold each value read in an integer array.
-It must convert any numeric value to its digital representation.
-it must print their signal values.
+## Features
+The program is a console application.
+- Prompt for a filename.
+- Open the file provided by the user.
+- Read character by character.
+- Store each numeric character read converted to int value on int array
+- Convert each numeric value to its symbol value representation.
+- Store each signal to character array.
+- Print value store in character string as digital representation.
 
 ## Requirements
-It is a C programming exercise. You can use any compile under C89 or ANSIC C90 I compiled it with `CodeBlock`
-I made my own framework `mini_framework()` that include dependencies functions but it can be modify to run without it.
-Users can remove it
-It’s only for your workflow
-It’s optional
+**Language:** ANSIC C
+
+### Library dependencies
+- `ctype.h`
+- `stdio.h`
+- `stdlib.h`
+- `mini_framework` - a custom toolkit desgined by me to speed up project development
 
 ## Installation
-No instalation required only compiled it and run.
+You can clone the project from github
+- **Source:** git clone `https://github.com/AmauriDev/EX11C12.git`
+- **IDE:** `https://www.codeblocks.org/downloads/`
+Compile it
 
 ## Usage
-When you open the program in console mode.
-Type a filename and ready.
+**Windows platform:**
+Inside the project folder, navigate to the `build/` directory.
+Open a CMD windows and run:
+`11-exercise`
 
-## How it works
-1. Get filename
-2. Read file
-3. Convert numeric > symbol
-4. Print picture
+## Project structure
+`project-root`
+- `build/` -  compiled executable
+- `docs/`  - documentation files
+- `mini_framework/` - custom helper functions
+- `pseudocode/` - algorithm design and pseudocode
 
-**Remember**
-File specification document must be
-20 rows by 30 columns of value each column must be separete with a blank space.
+## Modules.
+- `main()` All the logic is currently inside the main module. Later, it will be modularized into separate functionalities.
+
+## License
+This project is released under the MIT License.  
+It applies only to the source code and documentation written by me. 
+For the complete license text, see the [LICENSE](LICENSE.md) file.
+The original exercise description comes from *C Primer Plus, 3rd Edition* (Stephen Prata, Sams Publishing, 1998) and is the property of its respective author and publisher.
+
 
 ## Author
-Amauris Frias
+- Amauris Frias
+
+### Exercise Source
+This programming exercise is based on the book:
+
+*C Primer Plus, 3rd Edition*  
+Author: **Stephen Prata**  
+Publisher: **Sams Publishing (1998)**  
+
+The exercise description belongs to its original author and publisher.  
+This repository only contains my own implementation and documentation for educational purposes.
 
