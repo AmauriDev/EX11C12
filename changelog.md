@@ -6,6 +6,49 @@ All notable change of [11-exercise] will be documented in this file.
 
 ### Planned
 
+## [0.5.0] 2025-11-26
+- `print_symbol()` print a symbolic character line as a digital picture
+
+  **Arguments**
+  - `line` - String array
+  - `rows` - Set the maximum rows's length
+
+  **Behavior**
+  - Go in a loop through lines from 0 to `rows` elements
+
+  **Output**
+  - Each string in `line` array
+
+## [0.4.0] 2025-11-26
+### Added
+- `close_file()` A wrapper function around `fclose()` that prints a custom message.
+
+  **Arguments**
+  - `in` - A pointer to an open FILE stream.
+
+  **Behavior**
+  - Validate pointer
+  - Attempt to close the file.
+  - Print a success or error message.
+
+  **Output**
+  - Print a custom message to stdout or stderr
+
+## [0.3.0] 2025-11-26
+### Added
+- `int_to_symbol()` - Print symbolic character as a digital picture.
+  **Arguments**
+  - `location` - The index of the symbol (expecte range 0-9)
+
+
+  **Behavior**
+  - Validate the index.
+  - Return teh mapped symbol.
+  - If it out of range, return a fallback symbol.
+
+  **Output**
+  - A single character representing the symbol
+
 ## [0.2.0] 2025-11-24
 ### Added
 - `char_to_int()` - Converts a digital character ('0' - '9') into its integer value
