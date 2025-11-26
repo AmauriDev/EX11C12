@@ -25,9 +25,8 @@ int main()
 
 
     while((c = fgetc(in)) != EOF){
-        if(isspace(c)) continue;
-
-        *(allInput++) = char_to_int(c);
+        if(!isspace(c))
+            *(allInput++) = char_to_int(c);
     }
 
 
