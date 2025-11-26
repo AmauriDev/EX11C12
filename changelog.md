@@ -5,6 +5,27 @@ All notable change of [11-exercise] will be documented in this file.
 ## [Unreleased]
 
 ### Planned
+- `file_specification_document` - Evaluates if the file opened meets requiemenets need
+
+## [0.6.0] 2025-11-26
+### Added
+- `read_data_from_file()` - read characters from file filtering [space, tab] character and convert from digit character to int value using `char_to_int()`
+
+  **Arguments**
+  - `in` A pointer to apened FILE stream.
+  - `store` - A pointer to int array
+
+  **Behavior**
+  - Read character by character until EOF
+  - Filter character read with `isspace()`
+  - Call `char_to_int()` to convert from digit character to its equivalent int
+  - Validate value from `char_to_int()` to store it on `store` pointer int array
+  - Store each character converted into `store` pointer int array
+
+  **Output**
+  - no return o output value
+
+
 
 ## [0.5.0] 2025-11-26
 - `print_symbol()` print a symbolic character line as a digital picture
