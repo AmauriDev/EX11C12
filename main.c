@@ -48,12 +48,7 @@ int main()
     }
 
     // Print digital representation
-    for(rows = 0; rows < ROWS; rows++){
-        for(cols = 0; cols < COLS; cols++){
-            printf("%c", outputValue[rows][cols]);
-        }
-        printf("\n");
-    }
+    print_symbol(outputValue, ROWS);
     return 0;
 }
 
