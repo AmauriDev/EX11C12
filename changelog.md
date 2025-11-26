@@ -1,5 +1,10 @@
-# CHANGELOG
-All notable changes will be document in this file.
+# Changelog
+
+All notable change of [11-exercise] will be documented in this file.
+
+## [Unreleased]
+
+### Planned
 
 ## [0.2.0] 2025-11-24
 ### Added
@@ -15,9 +20,42 @@ All notable changes will be document in this file.
 ### Update
 - README with exercise source and author information.
 
-### Library dependencies
-- `ctype.h`
-- `stdio.h`
-- `stdlib.h`
-- `mini_framework` - a custom toolkit desgined by me to speed up project development
+### Added
+- MIT License file.
+- 
+- `main()` - Initial logical implementation applied.
 
+- `open_file()` :
+    **Arguments**
+    - `filename` - The name of the file to open.
+    - `mode` - Acces mode ("r" for read).
+    - `handler_error` - Behavior when the file cannot be opened. 
+
+#### Folder structure
+Define how the project is organized during the development process.
+
+- **docs/** - Contains all project documentation:
+ - Product Requirements Document (PRD)
+ - Software Requirements Document (SRD)
+ - Design Phase Document (DPD)
+
+- **pseudocode/** - Contains logical design document to guide implementation:
+ - `ps_main.txt` - Main driver module; coordinates other modules.
+ - `ps_get_numeric_value.lib` - Reads numercis values from file and store them in an integer array.
+
+- **mini_framework/ (toolkit)** - General-purpose functions to speed up development:
+ - `open_file()` - Open files safely with error handling   
+
+
+#### MVP Implementation
+- First working version of the program:
+ - Reads a 20x30 integer matrix from file.
+ - Convert numeric values to signal characters.
+ - Print the digital representation.
+
+#### Git & Workflow
+- Mutiple development branches created:
+ - `documentation`
+ - `design-phase`
+ - `pseudocode`
+ - `implementation` 
