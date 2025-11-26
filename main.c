@@ -23,20 +23,11 @@ int main()
     in = open_file("file.txt", "r", EXIT_ON_ERROR);
 
 
-    while((c = fgetc(in)) != EOF){
-        if(!isspace(c)){
-            value = char_to_int(c);
-            if(value == -1)
-                *(allInput++) = 0;
-            else
-                *(allInput++) = value;
-        }
-
-    }
+    read_data_from_file(in, allInput);
 
 
     // Close the file
-   close_file(in);
+    close_file(in);
 
     // Convert numeric value to its signal representation
     for(rows = 0; rows < ROWS; rows++){
