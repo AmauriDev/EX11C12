@@ -4,9 +4,6 @@
 #include <string.h>
 #include "mini_framework/framework.h"
 #include "src/modules.h" // local modules
-#define ROWS 20
-#define COLS 30
-#define EXIT_ON_ERROR 1
 
 int main()
 {
@@ -14,8 +11,6 @@ int main()
     static int inputValue[ROWS][COLS];
     static int *allInput = &inputValue[0][0];
     char outputValue[ROWS][COLS + 1];
-    int indexValue = 0, rows = 0, cols = 0;
-    int c, value;
     FILE *in;
 
 
@@ -30,19 +25,11 @@ int main()
     close_file(in);
 
     // Convert numeric value to its signal representation
-    for(rows = 0; rows < ROWS; rows++){
-        for(cols = 0; cols < COLS; cols++){
-            indexValue = inputValue[rows][cols];
-            outputValue[rows][cols] = int_to_symbol(indexValue);
-        }
-        outputValue[rows][cols] = '\0';
-    }
+    copy_int_to_symbol(inputValue, outputValue, ROWS);
 
     // Print digital representation
     print_symbol(outputValue, ROWS);
     return 0;
 }
-
-// Modules definition
 
 
