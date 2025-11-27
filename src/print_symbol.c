@@ -23,7 +23,7 @@
 *   - <stdio.h> standard library
 */
 
- void print_symbol(char line[][31], int rows){
+ void print_symbol(char line[][COLS + 1], int rows){
     int index;
     for(index = 0; index < rows; index++){
         puts(line[index]);
