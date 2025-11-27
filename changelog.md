@@ -7,6 +7,41 @@ All notable change of [11-exercise] will be documented in this file.
 ### Planned
 - `file_specification_document` - Evaluates if the file opened meets requiemenets need
 
+## [0.7.0] 2025-11-27
+### Removed
+	- Unusded local variables `indexValue`, `rows`, `cols`, `c` & `value` variables
+
+### Changed
+	- `main()` : 
+		- Constants `ROWS` & `COLS` was moved to `modules.h` all modules can access them.
+	
+	- `print_symbol()` : 
+		- Updated function signature to receive `ROWS` and `COLS` as arguments for better flexibility and consistency
+		
+### Added
+- `copy_to_symbol()` - Copy values from a 2D integer array into string array unsing `int_to_symbol()` as a converter.
+	**Arguments**
+		- `source` - 2D Two dimensional int array hold int value to be copy
+		- `string` - 2D String array store value from `source` converted with `int_to_symbol()`
+		- `max` - Total number of rows to process.
+		
+	**Behavior**
+		1. Iterate through rows (`0 to max`)
+		2. Iterate through columns (`0 to COLS`)
+		3. Extract integer value from `source[rows][cols]`
+		4. Converte using `int_to_symbol()` and store into `string[rows][cols]`
+		5. Append null terminator (`'\0'`) at the end of each row
+		
+	**Output**
+		void (no return value)
+		
+	**Note**
+		- Each row in `string` becomes a valid C string
+		
+	**Dependencies**
+		- `int_to_symbol()`
+		- `COLS` and `ROWS` constant from `modules.h`
+
 ## [0.6.0] 2025-11-26
 ### Added
 - `read_data_from_file()` - read characters from file filtering [space, tab] character and convert from digit character to int value using `char_to_int()`
@@ -109,13 +144,6 @@ Define how the project is organized during the development process.
 
 - **mini_framework/ (toolkit)** - General-purpose functions to speed up development:
  - `open_file()` - Open files safely with error handling   
-
-
-#### MVP Implementation
-- First working version of the program:
- - Reads a 20x30 integer matrix from file.
- - Convert numeric values to signal characters.
- - Print the digital representation.
 
 #### Git & Workflow
 - Mutiple development branches created:
