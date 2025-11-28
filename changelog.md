@@ -5,7 +5,37 @@ All notable change of [11-exercise] will be documented in this file.
 ## [Unreleased]
 
 ### Planned
-- `file_specification_document` - Evaluates if the file opened meets requiemenets need
+
+
+## [0.8.0] 2025-11-28
+
+### Added
+- `valid_file()` - This module checks if the file meets characters specification document
+  
+  **Arguments**
+  - `in` - A pointer to an opened FILE stream.
+
+**Behavior**
+  1. Read the file until eof
+  2. Count all charactes read
+  3. Filter digit and space characters
+  4. Count all digits character
+  5. Count all spaces character
+  6. Go to start to the file
+  7. validate digits, spaces and total characters
+    - total charcters 1180
+    - valid digits 600
+    - valid spaces 580
+  
+  **Output**
+    - return 1 if it is a valid file and 0 is no
+
+  **Note**
+    - I use `c == ' '` because `isspace()` check if there is a `tab` or `space`
+
+  **Dependencies**
+    - `ctype.h`, `stdio.h`
+  
 
 ## [0.7.0] 2025-11-27
 ### Removed
