@@ -5,17 +5,26 @@
 #include "mini_framework/framework.h"
 #include "src/modules.h" // local modules
 
-int main()
+/*
+* [0.9.0] get_filename()
+constant length
+get_filename_msg
+*/
+
+int main(void)
 {
     // Declare local variables.
     static int inputValue[ROWS][COLS];
     static int *allInput = &inputValue[0][0];
     char outputValue[ROWS][COLS + 1];
+    char fileName[INPUT_LENGTH];
     FILE *in;
 
 
+    get_filename_msg(fileName, INPUT_LENGTH, "Type a file name");
+
     // Open a file.
-    in = open_file("file2.txt", "r", EXIT_ON_ERROR);
+    in = open_file(fileName, "r", EXIT_ON_ERROR);
 
     // Validate file
     if(valid_file(in) == 1){

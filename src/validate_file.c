@@ -17,7 +17,7 @@
 * Process:
 *   1 Read the file until eof.
 *   2 Count all characters read.
-*   3 Filter digit and space character.
+*   3 Filter digit, space and newline character ('\n') character.
 *   4 Count all digits character.
 *   5 Count all spaces character.
 *   6 Go to start to the file.
@@ -33,6 +33,7 @@
 *   - <stdio.h>, <ctype.h>
 */
 
+
 int valid_file(FILE *in){
     // Declare local variables
     const int TOTAL_CHARACTER = 1180;
@@ -43,17 +44,21 @@ int valid_file(FILE *in){
     int totalCharacter = 0;
     int c = 0;
     while((c = fgetc(in)) != EOF){
-        totalCharacter++;
+        if(c == '\n') continue; // Filter newline 
+
+        totalCharacter++; // Count all characters
 
         if(isdigit(c))
             validDigit++;
         
         if(c == ' ')
             validSpace++;
+        
+        
     }
     // Go to start to the file.
-    
     rewind(in);
+
     if(totalCharacter == TOTAL_CHARACTER && validDigit == TOTAL_VALID_DIGIT && validSpace == TOTAL_VALID_SPACES)
         return 1;
     else
