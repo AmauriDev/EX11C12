@@ -3,11 +3,40 @@
 All notable change of [11-exercise] will be documented in this file.
 
 ## [Unreleased]
+- `is_extention()` - Check if the user type the correct extention
 
 ### Planned
+## [0.8.1] 2025-11-28
+### Fixed
+- `valid_file()` 
+  - Corrected a validation issue in `valid_file()` where newline characters (`'\n'`)
+  were being counted as part of the total character count. This caused valid
+  input files to be incorrectly rejected depending on the editor or file format.
+  
+### Added
+- `get_filename()` - Prompt for a file name with a custom message
 
+  **Arguments**
+  - `input` - Buffer to store string
+  - `size`  - Size of the buffer
+  - `msg`   - A custom message to be displayed
 
-## [0.8.0] 2025-11-28
+  **Behavior**
+    - Display a custom message
+    - Receive a filename by the user.
+    - Store it int `input` buffer string
+    - Buffer's length input cannot exceed `size` argument
+
+  **Output**
+    - return 1 if the `size` is less than 0 or 1 if was success
+
+  **Note**
+    - This function is a wrapper if `get_string()`. It came from the `mini_framework()` implementation.
+
+  **Dependencies**
+    - `mini_framework()`, `<stdio.h>`, `<string.h>` 
+
+## [0.7.1] 2025-11-28
 
 ### Added
 - `valid_file()` - This module checks if the file meets characters specification document
