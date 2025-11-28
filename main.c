@@ -15,20 +15,27 @@ int main()
 
 
     // Open a file.
-    in = open_file("file.txt", "r", EXIT_ON_ERROR);
+    in = open_file("file2.txt", "r", EXIT_ON_ERROR);
 
+    // Validate file
+    if(valid_file(in) == 1){
+        // Get data from the file and store them into int array
+        read_data_from_file(in, allInput);
 
-    read_data_from_file(in, allInput);
+        // Convert numeric value to its signal representation
+        copy_int_to_symbol(inputValue, outputValue, ROWS);
+
+        // Print digital representation
+        print_symbol(outputValue, ROWS);
+        
+    }else{
+        fprintf(stderr, "Error: unknown format. It does not meet the file specification document\n");
+    }
 
 
     // Close the file
     close_file(in);
-
-    // Convert numeric value to its signal representation
-    copy_int_to_symbol(inputValue, outputValue, ROWS);
-
-    // Print digital representation
-    print_symbol(outputValue, ROWS);
+    
     return 0;
 }
 
