@@ -20,7 +20,7 @@
 *   - Ask the user to type a filename
 *   - Store it in @input
 *   - buffer's length input cannot exceed @size argument
-*   - Check if the file has an extension with is_extention()
+
 *
 * Output:
 *   - return 1 is the @size is less than 0 and return 0 if is success
