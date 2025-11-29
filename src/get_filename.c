@@ -23,7 +23,7 @@
 *   - Check if the file has an extension with is_extention()
 *
 * Output:
-*   - return 1 is the @size is less than 0 and return 0 if is success
+*   -  None (the filename is modified in-place).
 *
 * Note:
 *   This function is a wrapper of get_string(). It came from the (mini_framework()) implementation
