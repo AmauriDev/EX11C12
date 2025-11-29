@@ -3,9 +3,53 @@
 All notable change of [11-exercise] will be documented in this file.
 
 ## [Unreleased]
-- `is_extention()` - Check if the user type the correct extention
+
 
 ### Planned
+
+## [0.8.3] 2025-11-28
+### Added
+- `valid_extension()` - This module checks if the file has a valid extension
+
+	**Inputs**
+		- `input` - Buffer to store string
+		- `ext`   - extension of the file
+		
+	**Behavior**
+		1. Check if the file has an extension
+		2. If the file does not have an extension return 0 (without extension) - `get_filename()` add an extension if the user forgot type it.
+		3. If the file has the correct extension return `1` (Valid extension)
+		4. If the file has incorrect extension return `-1` (Invalid extension)
+		
+	**Output**
+		1. return 0 (Without extension)
+		2. return 1 (With extension)
+		3. return -1 (Invalid extension)
+		
+	**Dependencies**
+		- `string_in()`, `<string.h>`
+		
+- `string_in()` - This module searches a string into another string untill null character
+
+	**Inputs**
+		- `s1` - string array that contain the word
+		- `s2` - string array to look up.
+		
+	**Behavior**
+		1. Get string's length from `s1` and store into `s1Length`
+		2. Get string's length from `s2` and store into `s1Length`
+		3. The difference between `s1Length` and `s2Length` is stored into `size`
+		4. Go through a while loop from `s1` first character
+		5. If the `s1`does not contain into `s1` move pointer at 1 and search again
+		6. If the string was found return 1 and break is not return -1
+		
+	**Return**
+		- `1`  found string
+		- `-1` not found
+		
+	**Dependencies**
+		- `<string.h>`
+
 ## [0.8.1] 2025-11-28
 ### Fixed
 - `valid_file()` 
