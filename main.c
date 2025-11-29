@@ -5,12 +5,6 @@
 #include "mini_framework/framework.h"
 #include "src/modules.h" // local modules
 
-/*
-* [0.9.0] get_filename()
-constant length
-get_filename_msg
-*/
-
 int main(void)
 {
     // Declare local variables.
@@ -20,8 +14,13 @@ int main(void)
     char fileName[INPUT_LENGTH];
     FILE *in;
 
-
+    // Prompt for a filename
     get_filename_msg(fileName, INPUT_LENGTH, "Type a file name");
+
+    // Validate extension
+    if(valid_extension(fileName, ".txt") < 0){
+        fprintf(stderr, "Error: it is not a valid extension\n You can type without an extension\n or type .txt extension\n");
+    }
 
     // Open a file.
     in = open_file(fileName, "r", EXIT_ON_ERROR);
