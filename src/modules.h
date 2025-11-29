@@ -15,4 +15,6 @@ void read_data_from_file(FILE *in, int *store);
 void copy_int_to_symbol(const int source[][COLS], char string[][COLS + 1], int max);
 void get_filename_msg(char *input, const int size, const char *msg);
 int valid_file(FILE *in);
+int valid_extension(const char *input, const char *ext);
+int string_in(const char *s1, const char *s2);
 #endif // MODULES_H
