@@ -7,6 +7,26 @@ All notable change of [11-exercise] will be documented in this file.
 
 ### Planned
 
+## [0.8.4] 2025-11-29
+### Fixed
+- **Bug fix:** Extension validation now propertly prevents opening files with invalid extensions
+
+  **Before:**
+  - `valid_extension()` checked extension but didn't block file opening
+  - Program attempted to open .pdf, .doc, etc. files
+  
+  **After:**
+  - File openning wrapper in `if(valid_extension() >= 0)` block
+  - Invalid extensions cause immediate error and exit
+  - No attempt to open non-.txt files
+  
+  **Impact:**
+  - Safer file handling
+  - Clearer error messages
+  - Prevent undefined behavior with non-text files
+  
+  **Commit:** `fix(validation): prevent opening files with invalid extensions`
+
 ## [0.8.3] 2025-11-28
 ### Added
 - `valid_extension()` - This module checks if the file has a valid extension
