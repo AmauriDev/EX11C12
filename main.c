@@ -18,31 +18,33 @@ int main(void)
     get_filename_msg(fileName, INPUT_LENGTH, "Type a file name");
 
     // Validate extension
-    if(valid_extension(fileName, ".txt") < 0){
+    if(valid_extension(fileName, ".txt") >= 0){
+        // Open a file.
+        in = open_file(fileName, "r", EXIT_ON_ERROR);
+
+        // Validate file
+        if(valid_file(in) == 1){
+            // Get data from the file and store them into int array
+            read_data_from_file(in, allInput);
+
+            // Convert numeric value to its signal representation
+            copy_int_to_symbol(inputValue, outputValue, ROWS);
+
+            // Print digital representation
+            print_symbol(outputValue, ROWS);
+        
+        }else{
+            fprintf(stderr, "Error: unknown format. It does not meet the file specification document\n");
+        }
+
+
+        // Close the file
+        close_file(in);
+    }else{
         fprintf(stderr, "Error: it is not a valid extension\n You can type without an extension\n or type .txt extension\n");
     }
 
-    // Open a file.
-    in = open_file(fileName, "r", EXIT_ON_ERROR);
-
-    // Validate file
-    if(valid_file(in) == 1){
-        // Get data from the file and store them into int array
-        read_data_from_file(in, allInput);
-
-        // Convert numeric value to its signal representation
-        copy_int_to_symbol(inputValue, outputValue, ROWS);
-
-        // Print digital representation
-        print_symbol(outputValue, ROWS);
-        
-    }else{
-        fprintf(stderr, "Error: unknown format. It does not meet the file specification document\n");
-    }
-
-
-    // Close the file
-    close_file(in);
+    
     
     return 0;
 }
