@@ -8,8 +8,9 @@
 int main(void)
 {
     // Declare local variables.
-    static int inputValue[ROWS][COLS];
-    static int *allInput = &inputValue[0][0];
+    int inputValue[ROWS][COLS];
+    int *allInput = &inputValue[0][0];
+    int temp[ROWS][COLS];
     char outputValue[ROWS][COLS + 1];
     char fileName[INPUT_LENGTH];
     FILE *in;
@@ -27,8 +28,10 @@ int main(void)
             // Get data from the file and store them into int array
             read_data_from_file(in, allInput);
 
+            disglitching(inputValue, temp, ROWS);
             // Convert numeric value to its signal representation
-            copy_int_to_symbol(inputValue, outputValue, ROWS);
+            
+            copy_int_to_symbol(temp, outputValue, ROWS);
 
             // Print digital representation
             print_symbol(outputValue, ROWS);
