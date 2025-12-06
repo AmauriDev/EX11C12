@@ -17,4 +17,8 @@ void get_filename_msg(char *input, const int size, const char *msg);
 int valid_file(FILE *in);
 int valid_extension(const char *input, const char *ext);
 int string_in(const char *s1, const char *s2);
+void get_neighbors(const int inputs[][COLS], int row, int col, int neighbors[], int *count);
+int get_average(const int input[], int const size);
+int is_glitch(const int inputs[][COLS], int rows, int cols, const int neighbors[], int count);
+void disglitching(const int inputs[][COLS], int outputs[][COLS], const int rows);
 #endif // MODULES_H
