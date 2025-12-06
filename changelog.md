@@ -1,11 +1,45 @@
 # Changelog
 
-All notable change of [11-exercise] will be documented in this file.
+All notable change of [12-exercise] will be documented in this file.
 
 ## [Unreleased]
 
 
 ### Planned
+## [1.1.0] 2025-12-6
+### Added
+- `diglitching()`
+- Implemented disglitching (glitch-correction) as an extension to Exercise 11.
+- Added `get_neighbors()` module to retrieve existing neighbors.
+- Added `is_glitch()` module to evaluate glitch conditions.
+- Added `get_average()` for rounded averaging.
+- Added `disglitching()` controller for processing the full matrix.
+- Added complete documentation for all new modules.
+- Added test cases for boundaries (corners, borders, center).
+
+### Changed
+- Updated `modules.h` to include new function declarations.
+- Improved documentation structure and module grouping.
+
+### Notes
+- Non-breaking update; original behavior preserved.
+
+## [1.0.0] 2025-12-1
+### Added
+- Implemented full file-input -> processing -> ASCII-output pipeline.
+- Added function to read 20x30 matrix of integers (0-9) from a text file.
+- Implemented mapping from integer brightness values to ASCII symbols.
+- Added generation of a 20x31 character matrix (including `\0` terminator).
+- Implemented ASCII picture renreding in the terminal.
+- Implemented writing the resulting ASCII picture to an output text file.
+- Added input validation for the filename and file operations.
+
+### Fixed
+- N/A (initial release)
+
+### Notes
+- This version represents the first stable completion of Exercise 11
+- Server as the base version from which Exercise 12 (diglitching feature) extends
 
 ## [0.8.4] 2025-11-29
 ### Fixed
