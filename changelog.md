@@ -7,8 +7,7 @@ All notable change of [12-exercise] will be documented in this file.
 
 ### Planned
 ## [1.1.0] 2025-12-6
-### Added
-- `diglitching()`
+### Added - Diglitching Feature Added
 - Implemented disglitching (glitch-correction) as an extension to Exercise 11.
 - Added `get_neighbors()` module to retrieve existing neighbors.
 - Added `is_glitch()` module to evaluate glitch conditions.
