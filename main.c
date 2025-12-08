@@ -5,6 +5,7 @@
 #include "mini_framework/framework.h"
 #include "src/modules.h" // local modules
 #include "include/core.h"
+#include "include/validation.h"
 
 int main(void)
 {

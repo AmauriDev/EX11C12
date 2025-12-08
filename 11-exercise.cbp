@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="11-exercise" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="build/11-exercise" prefix_auto="1" extension_auto="1" />
+				<Option object_output="build/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="build/11-exercise" prefix_auto="1" extension_auto="1" />
+				<Option object_output="build/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+		</Compiler>
+		<Unit filename="main.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="mini_framework/file_op/file_op.h" />
+		<Unit filename="mini_framework/file_op/open_file.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="mini_framework/file_op/read_words_from_file.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="mini_framework/framework.h" />
+		<Unit filename="mini_framework/framework_info.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="mini_framework/input/flush_buffer.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="mini_framework/input/get_double.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="mini_framework/input/get_float.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="mini_framework/input/get_int.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="mini_framework/input/get_long.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="mini_framework/input/get_string.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="mini_framework/input/input.h" />
+		<Unit filename="mini_framework/output/output.h" />
+		<Unit filename="mini_framework/process/process.h" />
+		<Unit filename="mini_framework/process/validate_cmd_arguments.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/char_to_int.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/close_file.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/copy_int_to_symbol.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/disglitching.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/get_average.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/get_filename.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/get_neighbors.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/int_to_symbol.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/is_glitch.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/modules.h" />
+		<Unit filename="src/print_symbol.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/read_data_from_file.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/string_in.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/valid_extension.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/validate_file.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>
