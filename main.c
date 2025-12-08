@@ -4,6 +4,7 @@
 #include <string.h>
 #include "mini_framework/framework.h"
 #include "src/modules.h" // local modules
+#include "include/core.h"
 
 int main(void)
 {
