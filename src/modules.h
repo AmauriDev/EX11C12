@@ -8,7 +8,6 @@
 #define COLS 30
 #define INPUT_LENGTH 100
 int char_to_int(int);
-char int_to_symbol(int);
 void close_file(FILE *in);
 void print_symbol(char line[][COLS + 1], int rows);
 void read_data_from_file(FILE *in, int *store);
