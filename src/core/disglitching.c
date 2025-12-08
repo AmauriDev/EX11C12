@@ -1,4 +1,7 @@
 #include "modules.h"
+static void get_neighbors(const int inputs[][COLS], int row, int col, int neighbors[], int *count);
+static int is_glitch(const int inputs[][COLS], int rows, int cols, const int neighbors[], int count);
+static int get_average(const int input[], int const size);
 /*
 * =======================================
 * Module: disglitching()
@@ -60,4 +63,177 @@ void disglitching(const int inputs[][COLS], int outputs[][COLS], const int rows)
 				outputs[row][col] = inputs[row][col];
 		}
 	}
+}
+
+
+/*
+* ========================
+* Module : get_neighbors()
+* ========================
+*
+* =============
+* Description
+* =============
+* - This module analyses a matrix retreives the values of all existing neihbors around a give (row, col) position.
+* - A neighbor is considered valid only if it exists inside matrix boundaries
+* 
+* ========================
+* Inputs:
+* ========================
+*	@inputs    - 2 Dimensional int array (matrix)
+*	@row       - Current row position in the matrix
+*	@col	   - Current column position in the matrix
+*	@neighbors - Integer array where each neighbor value will be stored
+*	@count	   - An integer passed by referenced; it will count how many neighbors were found
+*
+* ========================
+* Process
+* ========================
+*	- Reset *count to 0
+*	- Check in four possible directions (left, right, up, down)
+*	- For each valid direction:
+*		- Read neighbor's value from the matrix
+*		- Store it into neighbors[*count]
+*		- Increment *count
+*
+*	- Matrix boundaries are validated before accesing neighbors:
+*		- Left:  col > 0
+*		- Right: col == COLS -1
+*		- Up:	 row > 0
+*		- Down:  row == ROWS - 1
+*
+* ========================
+* Output:
+* ========================
+*	- neighbors[] is filled with the values of all neighbors found.
+*	- *count indicates how many neighbors were store (2, 3 or 4)
+*
+* ========================
+* Note:
+* ========================
+*	- The matrix must be at least 3x3 elements. Smaller matrices (1x1 or 2x2) cannot proive meaningful neighbor relationships for this feature
+*
+*/
+
+static void get_neighbors(const int inputs[][COLS], int row, int col, int neighbors[], int *count){
+    *count = 0;
+
+    /* Columns */
+    if(col == 0){
+        neighbors[(*count)++] = inputs[row][col + 1];
+    }
+    else if(col == COLS - 1){
+        neighbors[(*count)++] = inputs[row][col - 1];
+    }else{
+        neighbors[(*count)++] = inputs[row][col - 1];
+        neighbors[(*count)++] = inputs[row][col + 1];
+    }
+
+
+    /* Rows */
+    if(row == 0){
+        neighbors[(*count)++] = inputs[row + 1][col];
+    }
+    else if(row == ROWS - 1){
+       neighbors[(*count)++] = inputs[row - 1][col];
+    }
+    else{
+        neighbors[(*count)++] = inputs[row - 1][col];
+        neighbors[(*count)++] = inputs[row + 1][col];
+    }
+}
+
+/*
+* ==================================
+* Module: is_glitch() 
+* ==================================
+*
+* ==================================
+* Description:
+* ==================================
+*	- Evaluate a selected matrix value by comparing it with its neighbors
+*
+* ==================================
+* Inputs:
+* ==================================
+*	@inputs		- A 2D integer array
+*	@rows		- row's @inputs position
+*	@cols		- cols's @inputs position
+*	@neighbors  - An integer array that has @inputs's neighbors
+*	@count		- The number of neighbors in @neighbors array
+*
+* ==================================
+* Process:
+* ==================================
+*	Reset these variables
+*		@glitch = 0
+*		@diff = 0
+*
+*	1 Go through a loop from i = 0 to count's value
+*	2 Store the difference between @inputs and @neighbors into @diff
+*	3 If @diff is negative value, converts it to positive value
+*	4 If @diff is greater than 1, increment glitch
+*
+* ==================================
+* Output / Return :
+* ==================================
+*	- If @glitch is equal than @count return 1 otherwise 0
+*/
+
+static int is_glitch(const int inputs[][COLS], int rows, int cols, const int neighbors[], int count){
+    int glitch = 0;
+    int diff = 0;
+    for(int i = 0; i < count; i++){
+        diff = inputs[rows][cols] - neighbors[i];
+        if(diff < 0)
+            diff = -diff;
+
+        if(diff > 1)
+            glitch++;
+    }
+    return (glitch == count) ? 1 : 0;
+}
+
+/*
+*
+* ===============================
+* Module:get_average()
+* ===============================
+*
+* ===============================
+* Description:
+* ===============================
+*	- Obtain the average value of a matrix
+* 
+* ===============================
+* Inputs:
+* ===============================
+*	@input -An integer array 
+*	@size  - Number of elements in @input
+*
+* ===============================
+* Process:
+* ===============================
+*	Reset the following variables
+*	@total   = 0
+*	@average = 0
+*		Go through a loop from @i = 0 to @size value
+*		Stored the sum of @input[@i]
+*		Calculate its average 
+*
+* ===============================
+* Output / Return
+* ===============================
+*	Return the average value store in @average
+*
+*/
+static int get_average(const int input[], int const size){
+    float total = 0.0f;
+    float average = 0.0f;
+    for(int i = 0; i < size; i++){
+        total += input[i];
+    }
+
+    average = total / size;
+    return (int) (average + 0.5f);
 }
