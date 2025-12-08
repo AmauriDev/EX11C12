@@ -1,6 +1,6 @@
 #include<stdio.h>
 #include <ctype.h>
-#include "modules.h"
+#include "../../include/core.h"
 static int char_to_int(int c);
 
 /*

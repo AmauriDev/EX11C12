@@ -1,4 +1,4 @@
-#include "modules.h"
+#include "../../include/core.h"
 #define LENGTH 10
 static char int_to_symbol(int location);
 /* 

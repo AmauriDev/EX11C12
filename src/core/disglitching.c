@@ -1,4 +1,4 @@
-#include "modules.h"
+#include "../../include/core.h"
 static void get_neighbors(const int inputs[][COLS], int row, int col, int neighbors[], int *count);
 static int is_glitch(const int inputs[][COLS], int rows, int cols, const int neighbors[], int count);
 static int get_average(const int input[], int const size);

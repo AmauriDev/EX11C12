@@ -1,5 +1,5 @@
 #include<stdio.h>
-#include "modules.h"
+#include "../../include/core.h"
 /*
 * print_symbol() Module
 *
