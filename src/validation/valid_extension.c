@@ -1,4 +1,5 @@
 #include<string.h>
+#include "../../include/validation.h"
 static int string_in(const char *s1, const char *s2);
 
 /*
