@@ -1,0 +1,118 @@
+# depslib dependency file v1.0
+1762048288 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\mini_framework\file_op\open_file.c
+	<stdio.h>
+	<stdlib.h>
+	"file_op.h"
+	"../framework.h"
+
+1761927052 c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\mini_framework\file_op\file_op.h
+	"../framework.h"
+
+1763678415 c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\mini_framework\framework.h
+	<stdio.h>
+	<string.h>
+	"input/input.h"
+	"process/process.h"
+	"output/output.h"
+	"file_op/file_op.h"
+
+1761967171 c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\mini_framework\input\input.h
+	<stdio.h>
+	"../framework.h"
+
+1762130131 c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\mini_framework\process\process.h
+	"../framework.h"
+
+1761930616 c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\mini_framework\output\output.h
+	<stdio.h>
+	<stdlib.h>
+	"../framework.h"
+
+1761927157 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\mini_framework\file_op\read_words_from_file.c
+	"../framework.h"
+
+1761967437 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\mini_framework\framework_info.c
+	<stdio.h>
+	<string.h>
+	"framework.h"
+
+1761703104 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\mini_framework\input\flush_buffer.c
+	<stdio.h>
+	"input.h"
+
+1761967158 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\mini_framework\input\get_double.c
+	"input.h"
+
+1761967085 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\mini_framework\input\get_float.c
+	"input.h"
+
+1761966928 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\mini_framework\input\get_int.c
+	"input.h"
+
+1761966866 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\mini_framework\input\get_long.c
+	"input.h"
+
+1761930670 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\mini_framework\input\get_string.c
+	"input.h"
+	"../framework.h"
+	<string.h>
+
+1762130098 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\mini_framework\process\validate_cmd_arguments.c
+	"process.h"
+	"../framework.h"
+	<stdio.h>
+
+1764856654 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\src\close_file.c
+	<stdio.h>
+	"modules.h"
+
+1765211777 c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\src\modules.h
+	<stdio.h>
+	<ctype.h>
+
+1764856654 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\src\get_filename.c
+	<stdio.h>
+	<string.h>
+	"../mini_framework/framework.h"
+	"modules.h"
+
+1765211558 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\main.c
+	<stdio.h>
+	<stdlib.h>
+	<ctype.h>
+	<string.h>
+	"mini_framework/framework.h"
+	"src/modules.h"
+	"include/core.h"
+	"include/validation.h"
+
+1765210726 c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\include\core.h
+	<stdio.h>
+
+1765211520 c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\include\validation.h
+	<stdio.h>
+
+1765210726 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\src\core\copy_int_to_symbol.c
+	"../../include/core.h"
+
+1765210726 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\src\core\disglitching.c
+	"../../include/core.h"
+
+1765210726 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\src\core\print_symbol.c
+	<stdio.h>
+	"../../include/core.h"
+
+1765210726 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\src\core\read_data_from_file.c
+	<stdio.h>
+	<ctype.h>
+	"../../include/core.h"
+
+1765211520 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\src\validation\valid_extension.c
+	<string.h>
+	"../../include/validation.h"
+
+1765211520 source:c:\users\dsrso\onedrive\escritorio\c exercise\12 - file input output\12-exercise\src\validation\validate_file.c
+	<stdio.h>
+	<ctype.h>
+	"../../include/validation.h"
+

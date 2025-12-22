@@ -31,6 +31,9 @@
 		<Compiler>
 			<Add option="-Wall" />
 		</Compiler>
+		<Unit filename="include/core.h" />
+		<Unit filename="include/modules.h" />
+		<Unit filename="include/validation.h" />
 		<Unit filename="main.c">
 			<Option compilerVar="CC" />
 		</Unit>
@@ -69,47 +72,28 @@
 		<Unit filename="mini_framework/process/validate_cmd_arguments.c">
 			<Option compilerVar="CC" />
 		</Unit>
-		<Unit filename="src/char_to_int.c">
-			<Option compilerVar="CC" />
-		</Unit>
 		<Unit filename="src/close_file.c">
 			<Option compilerVar="CC" />
 		</Unit>
-		<Unit filename="src/copy_int_to_symbol.c">
+		<Unit filename="src/core/copy_int_to_symbol.c">
 			<Option compilerVar="CC" />
 		</Unit>
-		<Unit filename="src/disglitching.c">
+		<Unit filename="src/core/disglitching.c">
 			<Option compilerVar="CC" />
 		</Unit>
-		<Unit filename="src/get_average.c">
+		<Unit filename="src/core/print_symbol.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/core/read_data_from_file.c">
 			<Option compilerVar="CC" />
 		</Unit>
 		<Unit filename="src/get_filename.c">
 			<Option compilerVar="CC" />
 		</Unit>
-		<Unit filename="src/get_neighbors.c">
+		<Unit filename="src/validation/valid_extension.c">
 			<Option compilerVar="CC" />
 		</Unit>
-		<Unit filename="src/int_to_symbol.c">
-			<Option compilerVar="CC" />
-		</Unit>
-		<Unit filename="src/is_glitch.c">
-			<Option compilerVar="CC" />
-		</Unit>
-		<Unit filename="src/modules.h" />
-		<Unit filename="src/print_symbol.c">
-			<Option compilerVar="CC" />
-		</Unit>
-		<Unit filename="src/read_data_from_file.c">
-			<Option compilerVar="CC" />
-		</Unit>
-		<Unit filename="src/string_in.c">
-			<Option compilerVar="CC" />
-		</Unit>
-		<Unit filename="src/valid_extension.c">
-			<Option compilerVar="CC" />
-		</Unit>
-		<Unit filename="src/validate_file.c">
+		<Unit filename="src/validation/validate_file.c">
 			<Option compilerVar="CC" />
 		</Unit>
 		<Extensions />
